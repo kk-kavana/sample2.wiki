@@ -9,7 +9,7 @@
 9:40 - 10:00 AM
 
 Key Note Address
-by Nagesh Kumar (ThoughtWorks)
+by Ram (ThoughtWorks)
 
 
 
